@@ -1,73 +1,73 @@
 module.exports = {
   "Stock Problem": {
-    rootCause: "Stock unavailable in inventory.",
     severity: "Medium",
-    recommendation: "Update inventory and allocate available stock."
+    rootCause: "Stock unavailable in inventory.",
+    recommendation: "Update stock and allocate available material."
   },
 
   "Heat Not Available": {
-    rootCause: "Heat not generated from SMS.",
     severity: "High",
+    rootCause: "Heat not generated from SMS.",
     recommendation: "Coordinate with SMS department."
   },
 
   "Production Delay": {
-    rootCause: "Delay due to mill maintenance.",
     severity: "High",
-    recommendation: "Reschedule production and inform planning."
+    rootCause: "Mill maintenance delay.",
+    recommendation: "Reschedule production."
   },
 
   "Bundle Not Found": {
-    rootCause: "Bundle misplaced.",
     severity: "Medium",
-    recommendation: "Verify bundle tracking records."
+    rootCause: "Bundle misplaced.",
+    recommendation: "Verify bundle tracking."
   },
 
   "Available Bundles": {
-    rootCause: "Bundles available.",
     severity: "Low",
-    recommendation: "Proceed with dispatch."
+    rootCause: "Bundles available.",
+    recommendation: "Proceed for dispatch."
   },
 
   "Bundling Delay": {
-    rootCause: "Packing line congestion.",
     severity: "Medium",
+    rootCause: "Packing line congestion.",
     recommendation: "Increase manpower."
   },
 
   "Surface Defect": {
-    rootCause: "Improper rolling conditions.",
     severity: "High",
+    rootCause: "Rolling surface defect.",
     recommendation: "Inspect rolling mill."
   },
 
   "Dimension Issue": {
-    rootCause: "Improper calibration.",
     severity: "Medium",
-    recommendation: "Recalibrate equipment."
+    rootCause: "Improper calibration.",
+    recommendation: "Calibrate equipment."
   },
 
   "Quality Hold": {
-    rootCause: "Quality inspection pending.",
     severity: "High",
-    recommendation: "Complete inspection."
+    rootCause: "Quality inspection pending.",
+    recommendation: "Complete quality check."
   },
 
   "Dispatch Delay": {
-    rootCause: "Transport unavailable.",
     severity: "Medium",
+    rootCause: "Transport unavailable.",
     recommendation: "Arrange alternate transport."
   },
 
   "Shipment Pending": {
-    rootCause: "Shipment documentation incomplete.",
     severity: "Low",
-    recommendation: "Complete documentation."
+    rootCause: "Documentation pending.",
+    recommendation: "Complete shipment documents."
   },
 
   "Loading Issue": {
-    rootCause: "Crane unavailable.",
     severity: "Medium",
+    rootCause: "Crane unavailable.",
     recommendation: "Schedule loading equipment."
   }
 };

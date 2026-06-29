@@ -1,3 +1,4 @@
+const analyzeRoutes = require("./routes/analyzeRoutes");
 const issueRoutes = require("./routes/issueRoutes");
 const categoryRoutes = require("./routes/categoryRoutes");
 const express = require("express");
@@ -10,6 +11,7 @@ app.use(express.json());
 app.use("/api/mills", millRoutes);
 app.use("/api/categories", categoryRoutes);
 app.use("/api/issues", issueRoutes);
+app.use("/api/analyze", analyzeRoutes);
 app.get("/", (req, res) => {
   res.json({
     status: "success",
