@@ -42,7 +42,7 @@ const handleAnalyze = async () => {
 
   try {
     const response = await axios.post(
-      "http://localhost:5000/api/analyze",
+      "https://ppqm-backend.onrender.com/api/analyze",
       {
         issue: "Production Delay",
         heatNumber,
